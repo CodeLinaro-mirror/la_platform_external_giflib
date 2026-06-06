@@ -7,7 +7,7 @@ description: "A library and utilities for processing GIFs"
 third_party {
   license_type: NOTICE
   security {
-    tag: "NVD-CPE2.3:cpe:/a:giflib_project:giflib:5.1.1"
+    tag: "NVD-CPE2.3:cpe:/a:giflib_project:giflib:5.2.2"
   }
   last_upgrade_date {
     year: 2024
@@ -17,6 +17,7 @@ third_party {
   identifier {
     type: "Git"
     value: "https://git.code.sf.net/p/giflib/code"
-    version: "5.2.2"
+    version: "7cad0c7f5aaf5723b814549c024cac8c7d735077"
+    closest_version: "5.2.2"
   }
 }
